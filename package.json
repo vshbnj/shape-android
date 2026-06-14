@@ -1,0 +1,18 @@
+{
+  "name": "shape-mobile",
+  "version": "0.1.0",
+  "description": "Reverse-engineered Shape / APIGuard 3 Android SDK -> X-dUblrIiu-e / -g headers + native tag codec & generator",
+  "scripts": {
+    "decode-e": "bun src/main.ts decode-e",
+    "encode-e": "bun src/main.ts encode-e",
+    "decode-tag": "bun src/main.ts decode-tag",
+    "encode-tag": "bun src/main.ts encode-tag",
+    "decode-g": "bun src/main.ts decode-g",
+    "encode-g": "bun src/main.ts encode-g",
+    "generate": "bun src/main.ts generate"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "typescript": "^5"
+  }
+}

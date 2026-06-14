@@ -1,0 +1,10 @@
+node_modules/
+bun.lockb
+
+.idea/
+.vscode/
+
+.DS_Store
+
+.env
+.env.*
